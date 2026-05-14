@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test1 verifyhomepage">
+    <classes>
+      <class name="TestCases.tc1_verifyhomepage"/>
+    </classes>
+  </test> <!-- Test -->
+  <test name="Test2 verifyloginpage">
+    <classes>
+      <class name="TestCases.tc2_verifyloginpage"/>
+    </classes>
+  </test> <!-- Test -->
+  <test name="Test3 verifyregisterpage">
+    <classes>
+      <class name="TestCases.tc3_verifyregisterpage"/>
+    </classes>
+  </test> <!-- Test -->
+  <test name="Test4 verifysearchpage">
+    <classes>
+      <class name="TestCases.tc4_verifysearchpage"/>
+    </classes>
+  </test> <!-- Test -->
+  <test name="Test5 verifyhomepage">
+    <classes>
+      <class name="TestCases.tc5_verifyproductpage"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
